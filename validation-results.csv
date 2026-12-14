@@ -1,0 +1,6 @@
+test_id,test_case,expected_result,observed_result,evidence,reference
+T01,Normal: Viewer loads application list,Synthetic records visible; no update control,Implemented Viewer branch renders records as read-only,Code check; capture browser screenshot,index.html
+T02,Invalid transition: Closed → Open as Recruiter,Reject and retain existing status,Transition guard rejects targets not in nexts(current status),Code check; capture browser screenshot,index.html
+T03,Unauthorized: select Guest,Hide application rows and show denial,Guest branch exits before rendering records,Code check; capture browser screenshot,index.html
+T04,Missing update status,Reject update and show message,Empty status handled with REJECTED message,Code check; capture browser screenshot,index.html
+T05,Valid: Pending → Open as Recruiter,Update demo status and show success,Allowed transition updates selected record,Code check; capture browser screenshot,index.html

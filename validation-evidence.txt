@@ -1,0 +1,9 @@
+Task 04 evidence notes
+Source input: practice-data.csv, supplied fictional 24-record file.
+Implementation checks in index.html:
+- role selector includes Viewer, Recruiter, Guest.
+- Guest branch does not render records.
+- Viewer branch renders records without update controls.
+- update() rejects empty selection and invalid transitions.
+- nexts() permits Pending→Open/Closed and Open→Closed only.
+These are code/implementation checks, not independent browser execution or remote deployment. Open the demo and take readable screenshots for actual observed evidence before submission.
